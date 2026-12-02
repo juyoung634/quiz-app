@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#fff7ec" />
+    <meta name="description" content="5문제로 즐기는 생활 상식 퀴즈" />
+    <title>반짝 상식 퀴즈</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="page-decoration decoration-one" aria-hidden="true"></div>
+    <div class="page-decoration decoration-two" aria-hidden="true"></div>
+
+    <main class="app-shell">
+      <header class="site-header">
+        <div class="brand"><span class="brand-icon" aria-hidden="true">✦</span> 반짝 상식 퀴즈</div>
+        <span class="header-pill">5문제 · 약 2분</span>
+      </header>
+
+      <section id="start-screen" class="card start-card" aria-labelledby="start-title">
+        <div class="hero-art" aria-hidden="true"><span>?</span><i class="spark spark-one">✦</i><i class="spark spark-two">✳</i><i class="spark spark-three">✦</i></div>
+        <p class="eyebrow">가볍게 도전하는 오늘의 상식</p>
+        <h1 id="start-title">알쏭달쏭한 상식,<br /><span>몇 개나 맞힐까요?</span></h1>
+        <p class="intro-copy">일상에서 만나는 쉬운 질문 5개!<br />정답을 고르면 바로 해설을 볼 수 있어요.</p>
+        <button id="start-button" class="button button-primary" type="button">퀴즈 시작하기 <span aria-hidden="true">→</span></button>
+        <p class="small-note">로그인 없이 바로 시작할 수 있어요</p>
+      </section>
+
+      <section id="quiz-screen" class="card quiz-card" aria-labelledby="question-title" hidden>
+        <div class="quiz-topline"><span id="question-counter" class="counter"></span><span id="score-indicator" class="score-indicator"></span></div>
+        <div class="progress-track" role="progressbar" aria-label="퀴즈 진행률" aria-valuemin="0" aria-valuemax="5" aria-valuenow="0"><div id="progress-fill" class="progress-fill"></div></div>
+        <p class="eyebrow question-eyebrow">생활 상식 퀴즈</p>
+        <h2 id="question-title" tabindex="-1"></h2>
+        <p class="select-hint">정답이라고 생각하는 하나를 골라주세요.</p>
+        <div id="answer-list" class="answer-list" role="group" aria-labelledby="question-title"></div>
+        <div id="feedback" class="feedback" role="status" aria-live="polite" hidden></div>
+        <button id="next-button" class="button button-primary next-button" type="button" hidden>다음 문제 <span aria-hidden="true">→</span></button>
+      </section>
+
+      <section id="result-screen" class="card result-card" aria-labelledby="result-title" hidden>
+        <div id="result-emoji" class="result-emoji" aria-hidden="true"></div>
+        <p class="eyebrow">퀴즈 완료!</p>
+        <h2 id="result-title" tabindex="-1"></h2>
+        <p id="result-message" class="result-message"></p>
+        <div class="result-score"><strong id="final-score"></strong><span>/ 5</span></div>
+        <div class="review-heading"><h3>문제 다시 보기</h3><span>정답과 해설</span></div>
+        <ol id="review-list" class="review-list"></ol>
+        <button id="restart-button" class="button button-primary" type="button">다시 도전하기 <span aria-hidden="true">↻</span></button>
+      </section>
+
+      <footer class="site-footer">작은 호기심이 쌓이면 큰 상식이 돼요 ✦</footer>
+    </main>
+  </body>
+</html>
